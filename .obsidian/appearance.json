@@ -4,5 +4,6 @@
   "cssTheme": "Tokyo Night",
   "interfaceFontFamily": "Inter",
   "textFontFamily": "Inter",
-  "monospaceFontFamily": "JetBrainsMono Nerd Font Mono"
+  "monospaceFontFamily": "JetBrainsMono Nerd Font Mono",
+  "showRibbon": true
 }
