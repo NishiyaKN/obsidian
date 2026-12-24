@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "a26380fa82a28f34",
+        "id": "791d9d11b935776b",
         "type": "tabs",
         "children": [
           {
-            "id": "275286818f0fe5c3",
+            "id": "c8f245e3a18980e4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "97c04f002c729a92",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/yori/Downloads/personal-productivity-routine-handoff.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "personal-productivity-routine-handoff"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -233,9 +214,12 @@
       "obsidian-trash-explorer:Open trash explorer": false
     }
   },
-  "active": "97c04f002c729a92",
+  "active": "c8f245e3a18980e4",
   "lastOpenFiles": [
     "Untitled.md",
+    "file:/home/yori/Downloads/personal-productivity-routine-handoff.md",
+    "file:/home/yori/ai/rp/CONCEPTS.md",
+    "file:/home/yori/ai/rp/README.md",
     "000 USCS/CNC/treino por IA.md",
     "000 USCS/CNC/Base de Estudo Quiz.md",
     "000 USCS/CNC/9. N1 - Resumo.md",
@@ -262,9 +246,6 @@
     "000 USCS/QDS/9. Simulado.md",
     "000 USCS/QDS/999.md",
     "000 USCS/QDS/9. AF 1.md",
-    "000 USCS/QDS/4. Teste de Software.md",
-    "000 USCS/QDS/3. Avaliação Heurística.md",
-    "000 USCS/QDS/2. Metricas.md",
     "000 USCS/QDS/Media/modelo-v-desenvolvimento-niveis-de-teste.png",
     "000 USCS/ROB/Media/divisor-de-tensao-ldr.png",
     "000 USCS/ROB/Media/painel-io-dobot-magician.png",
